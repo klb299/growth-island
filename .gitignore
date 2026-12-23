@@ -1,0 +1,13 @@
+# Local game state and temporary SQLite files
+*.sqlite
+*.sqlite-*
+*.db
+*.db-*
+
+# Local development files
+.env
+.env.*
+node_modules/
+*.log
+.DS_Store
+Thumbs.db
